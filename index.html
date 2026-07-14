@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NS Beauty | Luxury Lip &amp; Beauty Essentials</title>
+<meta name="description" content="NS Beauty — luxury lip gloss, lipstick, lip oil and beauty essentials made in Nigeria.">
+
+<!-- Google Fonts: Playfair Display (headings) + Poppins (body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================= -->
+<!-- ANNOUNCEMENT BAR              -->
+<!-- ============================= -->
+<div class="announcement-bar" id="announcementBar">
+  <div class="announcement-track" id="announcementTrack">
+    <span>✨ Free Lagos delivery on orders above ₦50,000</span>
+    <span>💋 New: Nova Crystal Glossy Glow has landed</span>
+    <span>🎁 Use code GLOW10 for 10% off your first order</span>
+  </div>
+</div>
+
+<!-- ============================= -->
+<!-- NAVIGATION                    -->
+<!-- ============================= -->
+<header class="site-header" id="siteHeader">
+  <nav class="navbar" aria-label="Main navigation">
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="#home" class="logo">
+      <span class="logo-mark">NS</span>
+      <span class="logo-word">BEAUTY</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#why-us">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-icons">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 0 4.9 14.32l5.39 5.38 1.42-1.41-5.39-5.39A8 8 0 0 0 10 2Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/></svg>
+      </button>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-6.7-4.35-9.3-8.2C1 10.2 1.4 6.9 3.9 5.1c2.2-1.6 4.9-1 6.4 1 .5.6.9 1.3 1.7 1.3.8 0 1.2-.7 1.7-1.3 1.5-2 4.2-2.6 6.4-1 2.5 1.8 2.9 5.1 1.2 7.7C18.7 16.65 12 21 12 21Z"/></svg>
+        <span class="badge" id="wishlistCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartToggle" aria-label="Shopping cart">
+        <svg viewBox="0 0 24 24"><path d="M7 4h-2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2h-11.58c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.42 1.75-1.03l3.58-6.48c.08-.14.12-.31.12-.47 0-.55-.45-1-1-1H8.16l-.94-2ZM7 20a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- search overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 0 4.9 14.32l5.39 5.38 1.42-1.41-5.39-5.39A8 8 0 0 0 10 2Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/></svg>
+      <input type="text" id="searchInput" placeholder="Search glosses, lipsticks, oils…" autocomplete="off">
+      <button id="searchClose" aria-label="Close search">&times;</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</header>
+
+<!-- mobile slide nav backdrop -->
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+<main>
+
+<!-- ============================= -->
+<!-- HERO                          -->
+<!-- ============================= -->
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <svg class="hero-drip" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M300 20 C 420 120, 480 220, 460 340 C 445 430, 360 480, 300 480 C 240 480, 155 430, 140 340 C 120 220, 180 120, 300 20 Z" fill="url(#dripGradient)"/>
+    <defs>
+      <linearGradient id="dripGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F7DDE2"/>
+        <stop offset="100%" stop-color="#C88B9A"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="hero-content">
+    <p class="eyebrow fade-in">Made in Nigeria · Crafted for the Bold</p>
+    <h1 class="hero-title fade-in">Your Lips,<br>Your Language.</h1>
+    <p class="hero-sub fade-in">High-shine glosses, velvet lipsticks &amp; nourishing lip oils — designed to catch light and hold attention.</p>
+    <div class="hero-actions fade-in">
+      <a href="#shop" class="btn btn-primary ripple">Shop Now</a>
+      <a href="#featured-product" class="btn btn-ghost ripple">Meet Nova Crystal</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-portrait" aria-hidden="true">
+      <div class="portrait-shape"></div>
+      <div class="portrait-shine"></div>
+    </div>
+    <div class="floating-product float-1" aria-hidden="true">
+      <div class="product-visual tube tube--rosegold"><span class="cap"></span><span class="body"><span class="shine"></span></span></div>
+    </div>
+    <div class="floating-product float-2" aria-hidden="true">
+      <div class="product-visual tube tube--wine"><span class="cap"></span><span class="body"><span class="shine"></span></span></div>
+    </div>
+    <div class="floating-product float-3" aria-hidden="true">
+      <div class="product-visual tube tube--blush"><span class="cap"></span><span class="body"><span class="shine"></span></span></div>
+    </div>
+  </div>
+
+  <a href="#collections" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ============================= -->
+<!-- FEATURED COLLECTIONS          -->
+<!-- ============================= -->
+<section class="collections" id="collections">
+  <div class="section-head fade-in">
+    <p class="eyebrow">Shop by Category</p>
+    <h2>Featured Collections</h2>
+  </div>
+  <div class="collection-grid" id="collectionGrid">
+    <!-- injected by JS, one card per category -->
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- SHOP: FILTERS + BEST SELLERS  -->
+<!-- ============================= -->
+<section class="shop" id="shop">
+  <div class="section-head fade-in">
+    <p class="eyebrow">The Edit</p>
+    <h2>Best Sellers</h2>
+  </div>
+
+  <div class="shop-controls fade-in">
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="lip-gloss">Lip Gloss</button>
+      <button class="filter-btn" data-filter="lipstick">Lipstick</button>
+      <button class="filter-btn" data-filter="lip-oil">Lip Oil</button>
+      <button class="filter-btn" data-filter="beauty-essentials">Beauty Essentials</button>
+    </div>
+    <div class="shop-search">
+      <svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 0 4.9 14.32l5.39 5.38 1.42-1.41-5.39-5.39A8 8 0 0 0 10 2Zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/></svg>
+      <input type="text" id="shopSearchInput" placeholder="Find a product…">
+    </div>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+    <!-- injected by JS -->
+  </div>
+  <p class="empty-state" id="emptyState" hidden>No products match your search — try another keyword or filter.</p>
+</section>
+
+<!-- ============================= -->
+<!-- NEW ARRIVALS                  -->
+<!-- ============================= -->
+<section class="new-arrivals" id="new-arrivals">
+  <div class="section-head fade-in">
+    <p class="eyebrow">Just Dropped</p>
+    <h2>New Arrivals</h2>
+  </div>
+  <div class="product-grid" id="newArrivalsGrid">
+    <!-- injected by JS -->
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- FEATURED PRODUCT SPOTLIGHT    -->
+<!-- ============================= -->
+<section class="spotlight" id="featured-product">
+  <div class="spotlight-visual fade-in">
+    <div class="spotlight-glow"></div>
+    <div class="product-visual tube tube--rosegold tube--xl">
+      <span class="cap"></span>
+      <span class="body"><span class="shine"></span></span>
+    </div>
+  </div>
+  <div class="spotlight-content fade-in">
+    <p class="eyebrow">The Icon</p>
+    <h2>Nova Crystal <em>Glossy Glow</em></h2>
+    <p class="spotlight-desc">A weightless, mirror-shine gloss infused with vitamin E and crystal shimmer pigment. Non-sticky, deeply hydrating, and built to hold its glass-like finish from morning meetings to midnight dinners.</p>
+    <div class="spotlight-rating" id="spotlightRating"></div>
+    <p class="spotlight-price" id="spotlightPrice"></p>
+    <div class="spotlight-actions">
+      <button class="btn btn-primary ripple" id="spotlightAddCart">Add to Cart</button>
+      <button class="btn btn-outline ripple" id="spotlightWishlist">Add to Wishlist</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- WHY CHOOSE NS BEAUTY          -->
+<!-- ============================= -->
+<section class="why-us" id="why-us">
+  <div class="section-head fade-in light">
+    <p class="eyebrow">Why NS Beauty</p>
+    <h2>Beauty, Made With Intention</h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card fade-in">
+      <div class="why-icon">🌿</div>
+      <h3>Clean Ingredients</h3>
+      <p>Formulated without parabens or sulfates — kind to your lips, gentle on your skin.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon">🇳🇬</div>
+      <h3>Proudly Nigerian</h3>
+      <p>Designed and packaged in Lagos, for skin tones and climates we understand best.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon">💎</div>
+      <h3>Long-Wear Shine</h3>
+      <p>Our gloss formula is engineered to stay luminous for hours, not minutes.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-icon">🐰</div>
+      <h3>Cruelty-Free</h3>
+      <p>Never tested on animals — beauty that never costs more than it should.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- CUSTOMER REVIEWS              -->
+<!-- ============================= -->
+<section class="reviews" id="reviews">
+  <div class="section-head fade-in">
+    <p class="eyebrow">Loved By Many</p>
+    <h2>Customer Reviews</h2>
+  </div>
+  <div class="review-grid" id="reviewGrid">
+    <!-- injected by JS -->
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- INSTAGRAM GALLERY             -->
+<!-- ============================= -->
+<section class="instagram" id="instagram">
+  <div class="section-head fade-in">
+    <p class="eyebrow">@nsbeauty</p>
+    <h2>From Our Community</h2>
+  </div>
+  <div class="insta-grid" id="instaGrid">
+    <!-- injected by JS -->
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- NEWSLETTER                    -->
+<!-- ============================= -->
+<section class="newsletter">
+  <div class="newsletter-inner fade-in">
+    <h2>Get 10% Off Your First Order</h2>
+    <p>Join the NS Beauty list for early access to new shades and members-only offers.</p>
+    <form id="newsletterForm" class="newsletter-form">
+      <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+      <button type="submit" class="btn btn-primary ripple">Subscribe</button>
+    </form>
+    <p class="newsletter-msg" id="newsletterMsg" hidden></p>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!-- CONTACT                       -->
+<!-- ============================= -->
+<section class="contact" id="contact">
+  <div class="section-head fade-in">
+    <p class="eyebrow">Get In Touch</p>
+    <h2>We'd Love To Hear From You</h2>
+  </div>
+  <div class="contact-wrap">
+    <div class="contact-info fade-in">
+      <a class="contact-link whatsapp" href="https://wa.me/2348000000000" target="_blank" rel="noopener">
+        <span class="contact-icon">🟢</span> Chat on WhatsApp
+      </a>
+      <a class="contact-link" href="https://instagram.com/nsbeauty" target="_blank" rel="noopener">
+        <span class="contact-icon">📸</span> @nsbeauty on Instagram
+      </a>
+      <a class="contact-link" href="https://facebook.com/nsbeauty" target="_blank" rel="noopener">
+        <span class="contact-icon">📘</span> NS Beauty on Facebook
+      </a>
+      <a class="contact-link" href="https://tiktok.com/@nsbeauty" target="_blank" rel="noopener">
+        <span class="contact-icon">🎵</span> @nsbeauty on TikTok
+      </a>
+      <a class="contact-link" href="mailto:hello@nsbeauty.ng">
+        <span class="contact-icon">✉️</span> hello@nsbeauty.ng
+      </a>
+      <div class="map-placeholder" aria-label="Store location map placeholder">
+        <span>📍 Lagos, Nigeria — Map View</span>
+      </div>
+    </div>
+    <form class="contact-form fade-in" id="contactForm">
+      <label for="cfName">Name</label>
+      <input type="text" id="cfName" required placeholder="Your full name">
+      <label for="cfEmail">Email</label>
+      <input type="email" id="cfEmail" required placeholder="you@example.com">
+      <label for="cfMessage">Message</label>
+      <textarea id="cfMessage" rows="4" required placeholder="How can we help?"></textarea>
+      <button type="submit" class="btn btn-primary ripple">Send Message</button>
+      <p class="contact-msg" id="contactMsg" hidden></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================= -->
+<!-- FOOTER                        -->
+<!-- ============================= -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="logo-mark">NS</span> <span class="logo-word">BEAUTY</span>
+      <p>Luxury lip &amp; beauty essentials, made for radiant confidence.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="#shop">Lip Gloss</a>
+      <a href="#shop">Lipstick</a>
+      <a href="#shop">Lip Oil</a>
+      <a href="#shop">Beauty Essentials</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#why-us">About Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <a href="https://instagram.com/nsbeauty" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://tiktok.com/@nsbeauty" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://facebook.com/nsbeauty" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="footerYear"></span> NS Beauty. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- floating WhatsApp button -->
+<a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">🟢</a>
+
+<!-- ============================= -->
+<!-- PRODUCT MODAL                 -->
+<!-- ============================= -->
+<div class="modal-overlay" id="productModalOverlay">
+  <div class="product-modal" id="productModal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal-visual" id="modalVisual"></div>
+    <div class="modal-info">
+      <p class="modal-category" id="modalCategory"></p>
+      <h3 id="modalName"></h3>
+      <div class="modal-rating" id="modalRating"></div>
+      <p class="modal-price" id="modalPrice"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+      <p class="modal-availability" id="modalAvailability"></p>
+      <div class="modal-qty">
+        <span>Quantity</span>
+        <div class="qty-control">
+          <button id="modalQtyMinus" aria-label="Decrease quantity">&minus;</button>
+          <span id="modalQtyValue">1</span>
+          <button id="modalQtyPlus" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary ripple" id="modalAddCart">Add to Cart</button>
+        <button class="btn btn-outline ripple" id="modalWishlist">Add to Wishlist</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================= -->
+<!-- CART SLIDE-OUT                -->
+<!-- ============================= -->
+<div class="side-backdrop" id="cartBackdrop"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+  <div class="side-panel-head">
+    <h3>Your Bag</h3>
+    <button class="modal-close" id="cartClose" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <p class="empty-state" id="cartEmptyState" hidden>Your bag is empty. Let's fix that.</p>
+  <div class="cart-footer">
+    <div class="cart-subtotal">
+      <span>Subtotal</span>
+      <span id="cartSubtotal">₦0</span>
+    </div>
+    <button class="btn btn-primary ripple" id="checkoutBtn">Checkout via WhatsApp</button>
+    <button class="btn btn-text" id="clearCartBtn">Clear Cart</button>
+  </div>
+</aside>
+
+<!-- ============================= -->
+<!-- WISHLIST SLIDE-OUT            -->
+<!-- ============================= -->
+<div class="side-backdrop" id="wishlistBackdrop"></div>
+<aside class="cart-panel" id="wishlistPanel" aria-label="Wishlist">
+  <div class="side-panel-head">
+    <h3>Your Wishlist</h3>
+    <button class="modal-close" id="wishlistClose" aria-label="Close wishlist">&times;</button>
+  </div>
+  <div class="cart-items" id="wishlistItems"></div>
+  <p class="empty-state" id="wishlistEmptyState" hidden>No favorites yet — tap the heart on any product.</p>
+</aside>
+
+<!-- toast -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
